@@ -1,0 +1,30 @@
+{
+  "files": {
+    "README.md": "a05cec1a8d0cf75d7184292c4fc4d8012ac9ed1a087fc1bc918dd939f5b8bfd0",
+    "cpp/verify_pc1471.cpp": "8aa6a12fb15d2511edc2dd0a6dbce5a7dd21c946f038fb9f8b11fe3f62a7d1d1",
+    "data/audit_report.json": "078e5550a881433ee7fc18ea36a0cf46e90ce38df93ee1c344d3ad0ce0b052ed",
+    "data/cpp_crosscheck.json": "3e71a473c56c66a82ee71358d87a5319853d56cbf48f811ecabd775f58ace0e1",
+    "data/crosscheck_summary.json": "5c28950a43fa6972f616caa907ac672c14aeaef62b6c80a13cbcf305ebbd9e95",
+    "data/results_t1.json": "fe39ce84168e932f468ac5ce95e3c326ef7262b60cf1ea8f5d8760f18a088130",
+    "data/results_t2.json": "08bfe4f3f667dc0f07898053dba6cc8bb344670c553634f30a51cfc144126bd0",
+    "data/results_t3.json": "4262353ffd519fa1805e4ed53652ed4c92248f1354cc316a1913627b3d5e2bf5",
+    "data/results_t4.json": "d1abcbd2f8faa9163976c8550910277338b7505f334679208f479d54b482e37d",
+    "data/results_t5.json": "9d335c59bdec6f070b50473d9b6847b07cd9a1cda7905b5fcd483ef5ab123572",
+    "log.md": "6d7384d763f64047caa1e472156c7b07544bcd78497067f9a9fca8130e733f65",
+    "proof.md": "fb1bcf3d52e77869876dcd504ad6d5806d25c639ca852c86226df34175f70446",
+    "scripts/_guard.py": "98d0dfdf71bcda965275ae65480637d92ec226cdf5c2b902d0b6fb9902e5dc07",
+    "scripts/audit_literature.py": "f0bf9ccbf8506953b2a43c8321952384614108672c632036b14ae55a2adad7fa",
+    "scripts/build_manifest.py": "259d55152c23501a872e50c529d1aaf38bab01daa6f76a51dfd7762823eb84f8",
+    "scripts/compare_cpp.py": "18a282c9a1350889486691c03fb370bc99ba806011d3c3fac86e66c6f3942817",
+    "scripts/prove_theorem_1.py": "750975459754407cd225c5381a9e78453be3e0c1b669e3bf95966f4648d80293",
+    "scripts/prove_theorem_2.py": "145ef761fb55aaf83d40277f8c98d61acedadb1dbea59760d56f9d89a0460af3",
+    "scripts/prove_theorem_3.py": "0dfa52592027abe893e4c8211ddef2b41845e41c913207f5fdd2a8ffaac9509f",
+    "scripts/prove_theorem_4.py": "4417f27385ce3088f070ce4444820a5287732944e6a0d87c32ef9fc4947ce5c9",
+    "scripts/prove_theorem_5.py": "1adea977917bd045ae2cdd6b92d2b77122da339a9020ff3a46b7f32360889f9c",
+    "tests/test_adversarial.py": "20682340059658503a74510b8227d856cc3a11bb127e7bad38e30768436f70c0",
+    "trace/events.jsonl": "62da7986588e26d625f3b37832d98235059acab0af4a7798066e46ee419b0a2b",
+    "verify.sh": "39091b986c6d61e548cc7b55a52650c68bf584b21f13abf2315438c45ad879f7"
+  },
+  "n_files": 24,
+  "problem_id": "PC-1471"
+}

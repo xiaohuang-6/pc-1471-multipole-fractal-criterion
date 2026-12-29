@@ -1,0 +1,983 @@
+{
+  "Q_conic_matrix_det_over_Q": "0",
+  "css_commutator_and_GSD_checks": [
+    {
+      "L": 2,
+      "log_p_GSD": 6,
+      "p": 2,
+      "rank_X": 5,
+      "rank_Z": 5
+    },
+    {
+      "L": 3,
+      "log_p_GSD": 2,
+      "p": 2,
+      "rank_X": 26,
+      "rank_Z": 26
+    },
+    {
+      "L": 4,
+      "log_p_GSD": 14,
+      "p": 2,
+      "rank_X": 57,
+      "rank_Z": 57
+    },
+    {
+      "L": 2,
+      "log_p_GSD": 4,
+      "p": 3,
+      "rank_X": 6,
+      "rank_Z": 6
+    },
+    {
+      "L": 3,
+      "log_p_GSD": 12,
+      "p": 3,
+      "rank_X": 21,
+      "rank_Z": 21
+    },
+    {
+      "L": 4,
+      "log_p_GSD": 8,
+      "p": 3,
+      "rank_X": 60,
+      "rank_Z": 60
+    },
+    {
+      "L": 2,
+      "log_p_GSD": 2,
+      "p": 5,
+      "rank_X": 7,
+      "rank_Z": 7
+    },
+    {
+      "L": 3,
+      "log_p_GSD": 2,
+      "p": 5,
+      "rank_X": 26,
+      "rank_Z": 26
+    }
+  ],
+  "direct_matrix_rank_checks": [
+    {
+      "L": 2,
+      "dim_RL_mod_Ip": 3,
+      "formula_dim": 3,
+      "log_p_GSD_css": 6,
+      "match": true,
+      "p": 2
+    },
+    {
+      "L": 3,
+      "dim_RL_mod_Ip": 1,
+      "formula_dim": 1,
+      "log_p_GSD_css": 2,
+      "match": true,
+      "p": 2
+    },
+    {
+      "L": 4,
+      "dim_RL_mod_Ip": 7,
+      "formula_dim": 7,
+      "log_p_GSD_css": 14,
+      "match": true,
+      "p": 2
+    },
+    {
+      "L": 5,
+      "dim_RL_mod_Ip": 1,
+      "formula_dim": 1,
+      "log_p_GSD_css": 2,
+      "match": true,
+      "p": 2
+    },
+    {
+      "L": 6,
+      "dim_RL_mod_Ip": 3,
+      "formula_dim": 3,
+      "log_p_GSD_css": 6,
+      "match": true,
+      "p": 2
+    },
+    {
+      "L": 7,
+      "dim_RL_mod_Ip": 1,
+      "formula_dim": 1,
+      "log_p_GSD_css": 2,
+      "match": true,
+      "p": 2
+    },
+    {
+      "L": 8,
+      "dim_RL_mod_Ip": 15,
+      "formula_dim": 15,
+      "log_p_GSD_css": 30,
+      "match": true,
+      "p": 2
+    },
+    {
+      "L": 2,
+      "dim_RL_mod_Ip": 2,
+      "formula_dim": 2,
+      "log_p_GSD_css": 4,
+      "match": true,
+      "p": 3
+    },
+    {
+      "L": 3,
+      "dim_RL_mod_Ip": 6,
+      "formula_dim": 6,
+      "log_p_GSD_css": 12,
+      "match": true,
+      "p": 3
+    },
+    {
+      "L": 4,
+      "dim_RL_mod_Ip": 4,
+      "formula_dim": 4,
+      "log_p_GSD_css": 8,
+      "match": true,
+      "p": 3
+    },
+    {
+      "L": 5,
+      "dim_RL_mod_Ip": 5,
+      "formula_dim": 5,
+      "log_p_GSD_css": 10,
+      "match": true,
+      "p": 3
+    },
+    {
+      "L": 6,
+      "dim_RL_mod_Ip": 12,
+      "formula_dim": 12,
+      "log_p_GSD_css": 24,
+      "match": true,
+      "p": 3
+    },
+    {
+      "L": 7,
+      "dim_RL_mod_Ip": 7,
+      "formula_dim": 7,
+      "log_p_GSD_css": 14,
+      "match": true,
+      "p": 3
+    },
+    {
+      "L": 2,
+      "dim_RL_mod_Ip": 1,
+      "formula_dim": 1,
+      "log_p_GSD_css": 2,
+      "match": true,
+      "p": 5
+    },
+    {
+      "L": 3,
+      "dim_RL_mod_Ip": 1,
+      "formula_dim": 1,
+      "log_p_GSD_css": 2,
+      "match": true,
+      "p": 5
+    },
+    {
+      "L": 4,
+      "dim_RL_mod_Ip": 1,
+      "formula_dim": 1,
+      "log_p_GSD_css": 2,
+      "match": true,
+      "p": 5
+    },
+    {
+      "L": 5,
+      "dim_RL_mod_Ip": 9,
+      "formula_dim": 9,
+      "log_p_GSD_css": 18,
+      "match": true,
+      "p": 5
+    },
+    {
+      "L": 6,
+      "dim_RL_mod_Ip": 1,
+      "formula_dim": 1,
+      "log_p_GSD_css": 2,
+      "match": true,
+      "p": 5
+    },
+    {
+      "L": 7,
+      "dim_RL_mod_Ip": 1,
+      "formula_dim": 1,
+      "log_p_GSD_css": 2,
+      "match": true,
+      "p": 5
+    },
+    {
+      "L": 8,
+      "dim_RL_mod_Ip": 7,
+      "formula_dim": 7,
+      "log_p_GSD_css": 14,
+      "match": true,
+      "p": 5
+    },
+    {
+      "L": 2,
+      "dim_RL_mod_Ip": 1,
+      "formula_dim": 1,
+      "log_p_GSD_css": 2,
+      "match": true,
+      "p": 7
+    },
+    {
+      "L": 3,
+      "dim_RL_mod_Ip": 1,
+      "formula_dim": 1,
+      "log_p_GSD_css": 2,
+      "match": true,
+      "p": 7
+    },
+    {
+      "L": 4,
+      "dim_RL_mod_Ip": 1,
+      "formula_dim": 1,
+      "log_p_GSD_css": 2,
+      "match": true,
+      "p": 7
+    },
+    {
+      "L": 5,
+      "dim_RL_mod_Ip": 1,
+      "formula_dim": 1,
+      "log_p_GSD_css": 2,
+      "match": true,
+      "p": 7
+    },
+    {
+      "L": 6,
+      "dim_RL_mod_Ip": 7,
+      "formula_dim": 7,
+      "log_p_GSD_css": 14,
+      "match": true,
+      "p": 7
+    }
+  ],
+  "exact_Z_identities_zero": [
+    "0",
+    "0",
+    "0"
+  ],
+  "extended_torus_table": {
+    "11": [
+      {
+        "L": 2,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 3,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 4,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 5,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 6,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 7,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 8,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 9,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 10,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 11,
+        "dim_RL_mod_Ip": 21,
+        "log_p_GSD_css": 42
+      },
+      {
+        "L": 12,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 13,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 14,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 15,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 16,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      }
+    ],
+    "13": [
+      {
+        "L": 2,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 3,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 4,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 5,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 6,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 7,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 8,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 9,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 10,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 11,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 12,
+        "dim_RL_mod_Ip": 19,
+        "log_p_GSD_css": 38
+      },
+      {
+        "L": 13,
+        "dim_RL_mod_Ip": 25,
+        "log_p_GSD_css": 50
+      },
+      {
+        "L": 14,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 15,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 16,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      }
+    ],
+    "2": [
+      {
+        "L": 2,
+        "dim_RL_mod_Ip": 3,
+        "log_p_GSD_css": 6
+      },
+      {
+        "L": 3,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 4,
+        "dim_RL_mod_Ip": 7,
+        "log_p_GSD_css": 14
+      },
+      {
+        "L": 5,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 6,
+        "dim_RL_mod_Ip": 3,
+        "log_p_GSD_css": 6
+      },
+      {
+        "L": 7,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 8,
+        "dim_RL_mod_Ip": 15,
+        "log_p_GSD_css": 30
+      },
+      {
+        "L": 9,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 10,
+        "dim_RL_mod_Ip": 3,
+        "log_p_GSD_css": 6
+      },
+      {
+        "L": 11,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 12,
+        "dim_RL_mod_Ip": 7,
+        "log_p_GSD_css": 14
+      },
+      {
+        "L": 13,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 14,
+        "dim_RL_mod_Ip": 3,
+        "log_p_GSD_css": 6
+      },
+      {
+        "L": 15,
+        "dim_RL_mod_Ip": 25,
+        "log_p_GSD_css": 50
+      },
+      {
+        "L": 16,
+        "dim_RL_mod_Ip": 31,
+        "log_p_GSD_css": 62
+      }
+    ],
+    "3": [
+      {
+        "L": 2,
+        "dim_RL_mod_Ip": 2,
+        "log_p_GSD_css": 4
+      },
+      {
+        "L": 3,
+        "dim_RL_mod_Ip": 6,
+        "log_p_GSD_css": 12
+      },
+      {
+        "L": 4,
+        "dim_RL_mod_Ip": 4,
+        "log_p_GSD_css": 8
+      },
+      {
+        "L": 5,
+        "dim_RL_mod_Ip": 5,
+        "log_p_GSD_css": 10
+      },
+      {
+        "L": 6,
+        "dim_RL_mod_Ip": 12,
+        "log_p_GSD_css": 24
+      },
+      {
+        "L": 7,
+        "dim_RL_mod_Ip": 7,
+        "log_p_GSD_css": 14
+      },
+      {
+        "L": 8,
+        "dim_RL_mod_Ip": 8,
+        "log_p_GSD_css": 16
+      },
+      {
+        "L": 9,
+        "dim_RL_mod_Ip": 18,
+        "log_p_GSD_css": 36
+      },
+      {
+        "L": 10,
+        "dim_RL_mod_Ip": 10,
+        "log_p_GSD_css": 20
+      },
+      {
+        "L": 11,
+        "dim_RL_mod_Ip": 11,
+        "log_p_GSD_css": 22
+      },
+      {
+        "L": 12,
+        "dim_RL_mod_Ip": 24,
+        "log_p_GSD_css": 48
+      },
+      {
+        "L": 13,
+        "dim_RL_mod_Ip": 13,
+        "log_p_GSD_css": 26
+      },
+      {
+        "L": 14,
+        "dim_RL_mod_Ip": 14,
+        "log_p_GSD_css": 28
+      },
+      {
+        "L": 15,
+        "dim_RL_mod_Ip": 30,
+        "log_p_GSD_css": 60
+      },
+      {
+        "L": 16,
+        "dim_RL_mod_Ip": 16,
+        "log_p_GSD_css": 32
+      }
+    ],
+    "5": [
+      {
+        "L": 2,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 3,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 4,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 5,
+        "dim_RL_mod_Ip": 9,
+        "log_p_GSD_css": 18
+      },
+      {
+        "L": 6,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 7,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 8,
+        "dim_RL_mod_Ip": 7,
+        "log_p_GSD_css": 14
+      },
+      {
+        "L": 9,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 10,
+        "dim_RL_mod_Ip": 9,
+        "log_p_GSD_css": 18
+      },
+      {
+        "L": 11,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 12,
+        "dim_RL_mod_Ip": 7,
+        "log_p_GSD_css": 14
+      },
+      {
+        "L": 13,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 14,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 15,
+        "dim_RL_mod_Ip": 9,
+        "log_p_GSD_css": 18
+      },
+      {
+        "L": 16,
+        "dim_RL_mod_Ip": 7,
+        "log_p_GSD_css": 14
+      }
+    ],
+    "7": [
+      {
+        "L": 2,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 3,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 4,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 5,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 6,
+        "dim_RL_mod_Ip": 7,
+        "log_p_GSD_css": 14
+      },
+      {
+        "L": 7,
+        "dim_RL_mod_Ip": 13,
+        "log_p_GSD_css": 26
+      },
+      {
+        "L": 8,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 9,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 10,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 11,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 12,
+        "dim_RL_mod_Ip": 7,
+        "log_p_GSD_css": 14
+      },
+      {
+        "L": 13,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 14,
+        "dim_RL_mod_Ip": 13,
+        "log_p_GSD_css": 26
+      },
+      {
+        "L": 15,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 16,
+        "dim_RL_mod_Ip": 1,
+        "log_p_GSD_css": 2
+      }
+    ]
+  },
+  "naive_haah_p3_contrast": {
+    "conic_det_mod3": 2,
+    "coordinate_line_discriminant_mod3": 2,
+    "curve_in_YZ_mod3": "-Y**2 - Y*Z - Y - Z**2 - Z + 1",
+    "disjoint_zero_supports_verified": true,
+    "strict_fractal": true,
+    "torus_dims_L2_to_6": [
+      {
+        "L": 2,
+        "dim_RL_mod_Ip": 3
+      },
+      {
+        "L": 3,
+        "dim_RL_mod_Ip": 0
+      },
+      {
+        "L": 4,
+        "dim_RL_mod_Ip": 3
+      },
+      {
+        "L": 5,
+        "dim_RL_mod_Ip": 0
+      },
+      {
+        "L": 6,
+        "dim_RL_mod_Ip": 9
+      }
+    ]
+  },
+  "p3_planon_cofactors": {
+    "X2_minus_Y2_in_I3": false,
+    "X_minus_Y_in_I3": false,
+    "X_minus_Y_sq_in_I3": true,
+    "closed_form_log3_GSD": "2*L if 3 does not divide L else 4*L",
+    "f1_f3_to_X3_minus_Y3": {
+      "h1": "X^2 - Y^2 + X - Y",
+      "h2": "-(X - Y)",
+      "residual_mod3": "0"
+    },
+    "f1_g2_to_X3_minus_Y3": {
+      "h1": "X^2 - Y^2",
+      "h2": "-(X - Y)",
+      "residual_mod3": "0"
+    },
+    "f1_g2_to_Y3_minus_Z3": {
+      "h1": "Y^2 - Z^2",
+      "h2": "-(Y - Z)",
+      "residual_mod3": "0"
+    },
+    "lambda_radical_rank": 2,
+    "radical_I3": "(X - Y, Y - Z)"
+  },
+  "prime_trichotomy": [
+    {
+      "Q_factorization": [
+        [
+          "x^2 + x*y + y^2",
+          1
+        ]
+      ],
+      "classification": "strict_fractal_single_prime_splits_Fp2",
+      "collapse_all_four_presentations": true,
+      "f2_in_f1_g2": true,
+      "f2_in_f1_only": true,
+      "gb_1g2": [
+        "Y**2 + Y*Z + Y + Z**2 + Z + 1",
+        "X + Y + Z + 1"
+      ],
+      "n_associated_primes_over_Fp": 1,
+      "p": 2,
+      "poles_distinct": true,
+      "rank_lambda": 0,
+      "test1": true,
+      "test2": true,
+      "test3": true
+    },
+    {
+      "Q_factorization": [
+        [
+          "x + 2*y",
+          2
+        ]
+      ],
+      "classification": "non_reduced_2D_planon",
+      "collapse_all_four_presentations": true,
+      "f2_in_f1_g2": true,
+      "f2_in_f1_only": false,
+      "gb_1g2": [
+        "Y**2 + Y*Z + Z**2",
+        "X + Y + Z"
+      ],
+      "n_associated_primes_over_Fp": 1,
+      "p": 3,
+      "poles_distinct": false,
+      "rank_lambda": 2,
+      "test1": true,
+      "test2": false,
+      "test3": false
+    },
+    {
+      "Q_factorization": [
+        [
+          "x^2 + x*y + y^2",
+          1
+        ]
+      ],
+      "classification": "strict_fractal_single_prime_splits_Fp2",
+      "collapse_all_four_presentations": true,
+      "f2_in_f1_g2": true,
+      "f2_in_f1_only": false,
+      "gb_1g2": [
+        "Y**2 + Y*Z + 2*Y + Z**2 + 2*Z - 2",
+        "X + Y + Z + 2"
+      ],
+      "n_associated_primes_over_Fp": 1,
+      "p": 5,
+      "poles_distinct": true,
+      "rank_lambda": 0,
+      "test1": true,
+      "test2": true,
+      "test3": true
+    },
+    {
+      "Q_factorization": [
+        [
+          "x + 3*y",
+          1
+        ],
+        [
+          "x + 5*y",
+          1
+        ]
+      ],
+      "classification": "strict_fractal_two_primes_over_Fp",
+      "collapse_all_four_presentations": true,
+      "f2_in_f1_g2": true,
+      "f2_in_f1_only": false,
+      "gb_1g2": [
+        "Y**2 + Y*Z - 3*Y + Z**2 - 3*Z + 3",
+        "X + Y + Z - 3"
+      ],
+      "n_associated_primes_over_Fp": 2,
+      "p": 7,
+      "poles_distinct": true,
+      "rank_lambda": 0,
+      "test1": true,
+      "test2": true,
+      "test3": true
+    },
+    {
+      "Q_factorization": [
+        [
+          "x^2 + x*y + y^2",
+          1
+        ]
+      ],
+      "classification": "strict_fractal_single_prime_splits_Fp2",
+      "collapse_all_four_presentations": true,
+      "f2_in_f1_g2": true,
+      "f2_in_f1_only": false,
+      "gb_1g2": [
+        "Y**2 + Y*Z - 3*Y + Z**2 - 3*Z + 3",
+        "X + Y + Z - 3"
+      ],
+      "n_associated_primes_over_Fp": 1,
+      "p": 11,
+      "poles_distinct": true,
+      "rank_lambda": 0,
+      "test1": true,
+      "test2": true,
+      "test3": true
+    },
+    {
+      "Q_factorization": [
+        [
+          "x + 4*y",
+          1
+        ],
+        [
+          "x + 10*y",
+          1
+        ]
+      ],
+      "classification": "strict_fractal_two_primes_over_Fp",
+      "collapse_all_four_presentations": true,
+      "f2_in_f1_g2": true,
+      "f2_in_f1_only": false,
+      "gb_1g2": [
+        "Y**2 + Y*Z - 3*Y + Z**2 - 3*Z + 3",
+        "X + Y + Z - 3"
+      ],
+      "n_associated_primes_over_Fp": 2,
+      "p": 13,
+      "poles_distinct": true,
+      "rank_lambda": 0,
+      "test1": true,
+      "test2": true,
+      "test3": true
+    },
+    {
+      "Q_factorization": [
+        [
+          "x^2 + x*y + y^2",
+          1
+        ]
+      ],
+      "classification": "strict_fractal_single_prime_splits_Fp2",
+      "collapse_all_four_presentations": true,
+      "f2_in_f1_g2": true,
+      "f2_in_f1_only": false,
+      "gb_1g2": [
+        "Y**2 + Y*Z - 3*Y + Z**2 - 3*Z + 3",
+        "X + Y + Z - 3"
+      ],
+      "n_associated_primes_over_Fp": 1,
+      "p": 17,
+      "poles_distinct": true,
+      "rank_lambda": 0,
+      "test1": true,
+      "test2": true,
+      "test3": true
+    },
+    {
+      "Q_factorization": [
+        [
+          "x + 8*y",
+          1
+        ],
+        [
+          "x + 12*y",
+          1
+        ]
+      ],
+      "classification": "strict_fractal_two_primes_over_Fp",
+      "collapse_all_four_presentations": true,
+      "f2_in_f1_g2": true,
+      "f2_in_f1_only": false,
+      "gb_1g2": [
+        "Y**2 + Y*Z - 3*Y + Z**2 - 3*Z + 3",
+        "X + Y + Z - 3"
+      ],
+      "n_associated_primes_over_Fp": 2,
+      "p": 19,
+      "poles_distinct": true,
+      "rank_lambda": 0,
+      "test1": true,
+      "test2": true,
+      "test3": true
+    }
+  ],
+  "theorem": "T2_Gromov_3D_U1_Haah_complete_prime_p_classification"
+}

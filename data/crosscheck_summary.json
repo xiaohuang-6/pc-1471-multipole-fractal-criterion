@@ -1,0 +1,9 @@
+{
+  "cofactors_exact_match": true,
+  "crosscheck": "ISO_Cpp17_vs_SymPy_FLINT_Arb",
+  "max_df_abs_diff_arb_vs_cpp": 0.0,
+  "poly_weight_cases_matched": 23,
+  "status": "PASS",
+  "td_nullity_cases_matched": 21,
+  "torus_3d_cases_matched": 28
+}

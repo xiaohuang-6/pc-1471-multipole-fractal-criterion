@@ -1,0 +1,976 @@
+{
+  "koszul_exactness_checks": [
+    {
+      "gcd": "1",
+      "gcd_is_monomial_unit": true,
+      "koszul_exact": true,
+      "model": "Gromov_U1_Haah",
+      "p": 2,
+      "strict_fractal": true
+    },
+    {
+      "gcd": "1",
+      "gcd_is_monomial_unit": true,
+      "koszul_exact": true,
+      "model": "Gromov_U1_Haah",
+      "p": 3,
+      "strict_fractal": false
+    },
+    {
+      "gcd": "1",
+      "gcd_is_monomial_unit": true,
+      "koszul_exact": true,
+      "model": "Gromov_U1_Haah",
+      "p": 5,
+      "strict_fractal": true
+    },
+    {
+      "gcd": "1",
+      "gcd_is_monomial_unit": true,
+      "koszul_exact": true,
+      "model": "Gromov_U1_Haah",
+      "p": 7,
+      "strict_fractal": true
+    },
+    {
+      "gcd": "1",
+      "gcd_is_monomial_unit": true,
+      "koszul_exact": true,
+      "model": "Gromov_U1_Haah",
+      "p": 11,
+      "strict_fractal": true
+    },
+    {
+      "gcd": "1",
+      "gcd_is_monomial_unit": true,
+      "koszul_exact": true,
+      "model": "Gromov_U1_Haah",
+      "p": 13,
+      "strict_fractal": true
+    },
+    {
+      "gcd": "1",
+      "gcd_is_monomial_unit": true,
+      "koszul_exact": true,
+      "model": "Shifted_Naive_Haah",
+      "p": 3,
+      "strict_fractal": true
+    },
+    {
+      "gcd": "1",
+      "gcd_is_monomial_unit": true,
+      "koszul_exact": true,
+      "model": "BB_Eq12_2gen",
+      "p": 13,
+      "strict_fractal": true
+    },
+    {
+      "gcd": "1",
+      "gcd_is_monomial_unit": true,
+      "koszul_exact": true,
+      "model": "TD_model_2406_19275",
+      "p": 2,
+      "strict_fractal": false
+    },
+    {
+      "gcd": "1",
+      "gcd_is_monomial_unit": true,
+      "koszul_exact": true,
+      "model": "TD_model_2406_19275",
+      "p": 3,
+      "strict_fractal": false
+    }
+  ],
+  "p10_literal_statement_counterexamples_L2_to_64": [
+    {
+      "L": 9,
+      "exact_log2_GSD": 4,
+      "table1_sym_log2_GSD": 4
+    },
+    {
+      "L": 18,
+      "exact_log2_GSD": 8,
+      "table1_sym_log2_GSD": 8
+    },
+    {
+      "L": 21,
+      "exact_log2_GSD": 16,
+      "table1_sym_log2_GSD": 12
+    },
+    {
+      "L": 27,
+      "exact_log2_GSD": 4,
+      "table1_sym_log2_GSD": 4
+    },
+    {
+      "L": 33,
+      "exact_log2_GSD": 4,
+      "table1_sym_log2_GSD": 4
+    },
+    {
+      "L": 35,
+      "exact_log2_GSD": 12,
+      "table1_sym_log2_GSD": 12
+    },
+    {
+      "L": 36,
+      "exact_log2_GSD": 16,
+      "table1_sym_log2_GSD": 16
+    },
+    {
+      "L": 39,
+      "exact_log2_GSD": 4,
+      "table1_sym_log2_GSD": 4
+    },
+    {
+      "L": 42,
+      "exact_log2_GSD": 32,
+      "table1_sym_log2_GSD": 24
+    },
+    {
+      "L": 45,
+      "exact_log2_GSD": 28,
+      "table1_sym_log2_GSD": 28
+    },
+    {
+      "L": 49,
+      "exact_log2_GSD": 12,
+      "table1_sym_log2_GSD": 12
+    },
+    {
+      "L": 51,
+      "exact_log2_GSD": 4,
+      "table1_sym_log2_GSD": 4
+    },
+    {
+      "L": 54,
+      "exact_log2_GSD": 8,
+      "table1_sym_log2_GSD": 8
+    },
+    {
+      "L": 57,
+      "exact_log2_GSD": 4,
+      "table1_sym_log2_GSD": 4
+    }
+  ],
+  "phase_classification_matrix": [
+    {
+      "codim": 1,
+      "koszul_to": false,
+      "model": "Gromov 2D (1,1) p=3",
+      "phase": "SPT_or_SSB_fractal",
+      "strict_fractal": true
+    },
+    {
+      "codim": 1,
+      "koszul_to": false,
+      "model": "2D Newman-Moore p=2",
+      "phase": "SPT_or_SSB_fractal",
+      "strict_fractal": true
+    },
+    {
+      "codim": 1,
+      "koszul_to": false,
+      "model": "Gromov 2D (1,1) p=2 fwd",
+      "phase": "SPT_or_SSB_string",
+      "strict_fractal": false
+    },
+    {
+      "codim": 1,
+      "koszul_to": false,
+      "model": "Gromov 2D (1,1) p=2 ctr",
+      "phase": "SPT_or_SSB_composite_T2_only",
+      "strict_fractal": false
+    },
+    {
+      "codim": 2,
+      "koszul_to": true,
+      "model": "Gromov 3D U(1)-Haah p=3",
+      "phase": "TO_2D_planon_stack",
+      "strict_fractal": false
+    },
+    {
+      "codim": 2,
+      "koszul_to": true,
+      "model": "BB Eq.(12) p=2",
+      "phase": "TO_2D_planon_stack",
+      "strict_fractal": false
+    },
+    {
+      "codim": 2,
+      "koszul_to": true,
+      "model": "TD model 2406.19275 p=2",
+      "phase": "TO_hybrid_lineon_z_fractal_xy",
+      "strict_fractal": false
+    },
+    {
+      "codim": 2,
+      "koszul_to": true,
+      "model": "Sierpinski prism all p",
+      "phase": "TO_hybrid_lineon_z_fractal_xy",
+      "strict_fractal": false
+    },
+    {
+      "codim": 2,
+      "koszul_to": true,
+      "model": "Haah cubic code p=2",
+      "phase": "TO_type_II_strict_fractal",
+      "strict_fractal": true
+    },
+    {
+      "codim": 2,
+      "koszul_to": true,
+      "model": "Gromov 3D U(1)-Haah p=5,7,11,13",
+      "phase": "TO_type_II_strict_fractal",
+      "strict_fractal": true
+    },
+    {
+      "codim": 2,
+      "koszul_to": true,
+      "model": "Shifted naive Haah p=3",
+      "phase": "TO_type_II_strict_fractal",
+      "strict_fractal": true
+    },
+    {
+      "codim": 2,
+      "koszul_to": true,
+      "model": "BB Eq.(12) 2-gen p=13",
+      "phase": "TO_type_II_strict_fractal",
+      "strict_fractal": true
+    }
+  ],
+  "table1_audit_2_to_64": {
+    "discrepancies": [
+      {
+        "Lx": 21,
+        "Ly": 21,
+        "delta": 4,
+        "exact_log2_GSD": 16,
+        "table1_sym_log2_GSD": 12
+      },
+      {
+        "Lx": 21,
+        "Ly": 42,
+        "delta": 4,
+        "exact_log2_GSD": 16,
+        "table1_sym_log2_GSD": 12
+      },
+      {
+        "Lx": 42,
+        "Ly": 21,
+        "delta": 4,
+        "exact_log2_GSD": 16,
+        "table1_sym_log2_GSD": 12
+      },
+      {
+        "Lx": 42,
+        "Ly": 42,
+        "delta": 8,
+        "exact_log2_GSD": 32,
+        "table1_sym_log2_GSD": 24
+      }
+    ],
+    "n_discrepancies": 4,
+    "n_matches": 3965,
+    "total_pairs_checked": 3969
+  },
+  "td_21x21_explicit_basis_F2": {
+    "basis_vectors": [
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "factorization_note": "(X^2 + X + 1) * (X^6 + X^5 + X^4 + X^3 + X^2 + X + 1); deg = 2 + 6 = 8",
+    "gcd_mod2": "X**8 + X**6 + X**5 + X**4 + X**3 + X**2 + 1",
+    "period3_nullity": 2,
+    "period7_nullity": 6,
+    "sum_nullity": 8
+  },
+  "td_transfer_matrix_checks": [
+    {
+      "Lx": 3,
+      "Ly": 3,
+      "exact_log2_GSD": 4,
+      "matches_p10_no_building_block": true,
+      "matches_table1_sym": true,
+      "nullity_gcd": 2,
+      "nullity_transfer_matrix": 2,
+      "table1_sym_log2_GSD": 4
+    },
+    {
+      "Lx": 6,
+      "Ly": 6,
+      "exact_log2_GSD": 8,
+      "matches_p10_no_building_block": true,
+      "matches_table1_sym": true,
+      "nullity_gcd": 4,
+      "nullity_transfer_matrix": 4,
+      "table1_sym_log2_GSD": 8
+    },
+    {
+      "Lx": 7,
+      "Ly": 7,
+      "exact_log2_GSD": 12,
+      "matches_p10_no_building_block": true,
+      "matches_table1_sym": true,
+      "nullity_gcd": 6,
+      "nullity_transfer_matrix": 6,
+      "table1_sym_log2_GSD": 12
+    },
+    {
+      "Lx": 9,
+      "Ly": 9,
+      "exact_log2_GSD": 4,
+      "matches_p10_no_building_block": false,
+      "matches_table1_sym": true,
+      "nullity_gcd": 2,
+      "nullity_transfer_matrix": 2,
+      "table1_sym_log2_GSD": 4
+    },
+    {
+      "Lx": 10,
+      "Ly": 10,
+      "exact_log2_GSD": 0,
+      "matches_p10_no_building_block": true,
+      "matches_table1_sym": true,
+      "nullity_gcd": 0,
+      "nullity_transfer_matrix": 0,
+      "table1_sym_log2_GSD": 0
+    },
+    {
+      "Lx": 12,
+      "Ly": 6,
+      "exact_log2_GSD": 8,
+      "matches_p10_no_building_block": true,
+      "matches_table1_sym": true,
+      "nullity_gcd": 4,
+      "nullity_transfer_matrix": 4,
+      "table1_sym_log2_GSD": 8
+    },
+    {
+      "Lx": 14,
+      "Ly": 7,
+      "exact_log2_GSD": 12,
+      "matches_p10_no_building_block": true,
+      "matches_table1_sym": true,
+      "nullity_gcd": 6,
+      "nullity_transfer_matrix": 6,
+      "table1_sym_log2_GSD": 12
+    },
+    {
+      "Lx": 15,
+      "Ly": 5,
+      "exact_log2_GSD": 8,
+      "matches_p10_no_building_block": true,
+      "matches_table1_sym": true,
+      "nullity_gcd": 4,
+      "nullity_transfer_matrix": 4,
+      "table1_sym_log2_GSD": 8
+    },
+    {
+      "Lx": 15,
+      "Ly": 15,
+      "exact_log2_GSD": 28,
+      "matches_p10_no_building_block": true,
+      "matches_table1_sym": true,
+      "nullity_gcd": 14,
+      "nullity_transfer_matrix": 14,
+      "table1_sym_log2_GSD": 28
+    },
+    {
+      "Lx": 18,
+      "Ly": 18,
+      "exact_log2_GSD": 8,
+      "matches_p10_no_building_block": false,
+      "matches_table1_sym": true,
+      "nullity_gcd": 4,
+      "nullity_transfer_matrix": 4,
+      "table1_sym_log2_GSD": 8
+    },
+    {
+      "Lx": 21,
+      "Ly": 7,
+      "exact_log2_GSD": 12,
+      "matches_p10_no_building_block": true,
+      "matches_table1_sym": true,
+      "nullity_gcd": 6,
+      "nullity_transfer_matrix": 6,
+      "table1_sym_log2_GSD": 12
+    },
+    {
+      "Lx": 21,
+      "Ly": 21,
+      "exact_log2_GSD": 16,
+      "matches_p10_no_building_block": false,
+      "matches_table1_sym": false,
+      "nullity_gcd": 8,
+      "nullity_transfer_matrix": 8,
+      "table1_sym_log2_GSD": 12
+    },
+    {
+      "Lx": 24,
+      "Ly": 6,
+      "exact_log2_GSD": 8,
+      "matches_p10_no_building_block": true,
+      "matches_table1_sym": true,
+      "nullity_gcd": 4,
+      "nullity_transfer_matrix": 4,
+      "table1_sym_log2_GSD": 8
+    },
+    {
+      "Lx": 24,
+      "Ly": 24,
+      "exact_log2_GSD": 32,
+      "matches_p10_no_building_block": true,
+      "matches_table1_sym": true,
+      "nullity_gcd": 16,
+      "nullity_transfer_matrix": 16,
+      "table1_sym_log2_GSD": 32
+    },
+    {
+      "Lx": 30,
+      "Ly": 10,
+      "exact_log2_GSD": 16,
+      "matches_p10_no_building_block": true,
+      "matches_table1_sym": true,
+      "nullity_gcd": 8,
+      "nullity_transfer_matrix": 8,
+      "table1_sym_log2_GSD": 16
+    },
+    {
+      "Lx": 30,
+      "Ly": 20,
+      "exact_log2_GSD": 16,
+      "matches_p10_no_building_block": true,
+      "matches_table1_sym": true,
+      "nullity_gcd": 8,
+      "nullity_transfer_matrix": 8,
+      "table1_sym_log2_GSD": 16
+    },
+    {
+      "Lx": 35,
+      "Ly": 35,
+      "exact_log2_GSD": 12,
+      "matches_p10_no_building_block": false,
+      "matches_table1_sym": true,
+      "nullity_gcd": 6,
+      "nullity_transfer_matrix": 6,
+      "table1_sym_log2_GSD": 12
+    },
+    {
+      "Lx": 42,
+      "Ly": 42,
+      "exact_log2_GSD": 32,
+      "matches_p10_no_building_block": false,
+      "matches_table1_sym": false,
+      "nullity_gcd": 16,
+      "nullity_transfer_matrix": 16,
+      "table1_sym_log2_GSD": 24
+    },
+    {
+      "Lx": 45,
+      "Ly": 45,
+      "exact_log2_GSD": 28,
+      "matches_p10_no_building_block": false,
+      "matches_table1_sym": true,
+      "nullity_gcd": 14,
+      "nullity_transfer_matrix": 14,
+      "table1_sym_log2_GSD": 28
+    },
+    {
+      "Lx": 51,
+      "Ly": 51,
+      "exact_log2_GSD": 4,
+      "matches_p10_no_building_block": false,
+      "matches_table1_sym": true,
+      "nullity_gcd": 2,
+      "nullity_transfer_matrix": 2,
+      "table1_sym_log2_GSD": 4
+    },
+    {
+      "Lx": 63,
+      "Ly": 63,
+      "exact_log2_GSD": 124,
+      "matches_p10_no_building_block": true,
+      "matches_table1_sym": true,
+      "nullity_gcd": 62,
+      "nullity_transfer_matrix": 62,
+      "table1_sym_log2_GSD": 124
+    }
+  ],
+  "theorem": "T4_Koszul_exactness_and_2406_19275_torus_audit",
+  "zp_td_model_L2_to_20": {
+    "3": [
+      {
+        "L": 2,
+        "dim_gcd": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 3,
+        "dim_gcd": 3,
+        "log_p_GSD_css": 6
+      },
+      {
+        "L": 4,
+        "dim_gcd": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 5,
+        "dim_gcd": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 6,
+        "dim_gcd": 3,
+        "log_p_GSD_css": 6
+      },
+      {
+        "L": 7,
+        "dim_gcd": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 8,
+        "dim_gcd": 7,
+        "log_p_GSD_css": 14
+      },
+      {
+        "L": 9,
+        "dim_gcd": 9,
+        "log_p_GSD_css": 18
+      },
+      {
+        "L": 10,
+        "dim_gcd": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 11,
+        "dim_gcd": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 12,
+        "dim_gcd": 3,
+        "log_p_GSD_css": 6
+      },
+      {
+        "L": 13,
+        "dim_gcd": 7,
+        "log_p_GSD_css": 14
+      },
+      {
+        "L": 14,
+        "dim_gcd": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 15,
+        "dim_gcd": 3,
+        "log_p_GSD_css": 6
+      },
+      {
+        "L": 16,
+        "dim_gcd": 7,
+        "log_p_GSD_css": 14
+      },
+      {
+        "L": 17,
+        "dim_gcd": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 18,
+        "dim_gcd": 9,
+        "log_p_GSD_css": 18
+      },
+      {
+        "L": 19,
+        "dim_gcd": 1,
+        "log_p_GSD_css": 2
+      },
+      {
+        "L": 20,
+        "dim_gcd": 1,
+        "log_p_GSD_css": 2
+      }
+    ],
+    "5": [
+      {
+        "L": 2,
+        "dim_gcd": 0,
+        "log_p_GSD_css": 0
+      },
+      {
+        "L": 3,
+        "dim_gcd": 2,
+        "log_p_GSD_css": 4
+      },
+      {
+        "L": 4,
+        "dim_gcd": 3,
+        "log_p_GSD_css": 6
+      },
+      {
+        "L": 5,
+        "dim_gcd": 0,
+        "log_p_GSD_css": 0
+      },
+      {
+        "L": 6,
+        "dim_gcd": 2,
+        "log_p_GSD_css": 4
+      },
+      {
+        "L": 7,
+        "dim_gcd": 0,
+        "log_p_GSD_css": 0
+      },
+      {
+        "L": 8,
+        "dim_gcd": 3,
+        "log_p_GSD_css": 6
+      },
+      {
+        "L": 9,
+        "dim_gcd": 2,
+        "log_p_GSD_css": 4
+      },
+      {
+        "L": 10,
+        "dim_gcd": 0,
+        "log_p_GSD_css": 0
+      },
+      {
+        "L": 11,
+        "dim_gcd": 0,
+        "log_p_GSD_css": 0
+      },
+      {
+        "L": 12,
+        "dim_gcd": 5,
+        "log_p_GSD_css": 10
+      },
+      {
+        "L": 13,
+        "dim_gcd": 0,
+        "log_p_GSD_css": 0
+      },
+      {
+        "L": 14,
+        "dim_gcd": 0,
+        "log_p_GSD_css": 0
+      },
+      {
+        "L": 15,
+        "dim_gcd": 10,
+        "log_p_GSD_css": 20
+      },
+      {
+        "L": 16,
+        "dim_gcd": 3,
+        "log_p_GSD_css": 6
+      },
+      {
+        "L": 17,
+        "dim_gcd": 0,
+        "log_p_GSD_css": 0
+      },
+      {
+        "L": 18,
+        "dim_gcd": 2,
+        "log_p_GSD_css": 4
+      },
+      {
+        "L": 19,
+        "dim_gcd": 0,
+        "log_p_GSD_css": 0
+      },
+      {
+        "L": 20,
+        "dim_gcd": 15,
+        "log_p_GSD_css": 30
+      }
+    ],
+    "7": [
+      {
+        "L": 2,
+        "dim_gcd": 0,
+        "log_p_GSD_css": 0
+      },
+      {
+        "L": 3,
+        "dim_gcd": 2,
+        "log_p_GSD_css": 4
+      },
+      {
+        "L": 4,
+        "dim_gcd": 0,
+        "log_p_GSD_css": 0
+      },
+      {
+        "L": 5,
+        "dim_gcd": 0,
+        "log_p_GSD_css": 0
+      },
+      {
+        "L": 6,
+        "dim_gcd": 5,
+        "log_p_GSD_css": 10
+      },
+      {
+        "L": 7,
+        "dim_gcd": 0,
+        "log_p_GSD_css": 0
+      },
+      {
+        "L": 8,
+        "dim_gcd": 0,
+        "log_p_GSD_css": 0
+      },
+      {
+        "L": 9,
+        "dim_gcd": 2,
+        "log_p_GSD_css": 4
+      },
+      {
+        "L": 10,
+        "dim_gcd": 0,
+        "log_p_GSD_css": 0
+      },
+      {
+        "L": 11,
+        "dim_gcd": 0,
+        "log_p_GSD_css": 0
+      },
+      {
+        "L": 12,
+        "dim_gcd": 5,
+        "log_p_GSD_css": 10
+      },
+      {
+        "L": 13,
+        "dim_gcd": 0,
+        "log_p_GSD_css": 0
+      },
+      {
+        "L": 14,
+        "dim_gcd": 0,
+        "log_p_GSD_css": 0
+      },
+      {
+        "L": 15,
+        "dim_gcd": 2,
+        "log_p_GSD_css": 4
+      },
+      {
+        "L": 16,
+        "dim_gcd": 6,
+        "log_p_GSD_css": 12
+      },
+      {
+        "L": 17,
+        "dim_gcd": 0,
+        "log_p_GSD_css": 0
+      },
+      {
+        "L": 18,
+        "dim_gcd": 5,
+        "log_p_GSD_css": 10
+      },
+      {
+        "L": 19,
+        "dim_gcd": 6,
+        "log_p_GSD_css": 12
+      },
+      {
+        "L": 20,
+        "dim_gcd": 0,
+        "log_p_GSD_css": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "audit": "PC-1471_dynamic_primary_source_audit",
+  "checked_by_calculation": [
+    {
+      "computed_value": {
+        "det_A": 26,
+        "p13_classification": "strict_3D_fractal_codim2",
+        "p13_k1_op_weight": 91,
+        "p13_rank_lambda": 0,
+        "p2_classification": "2D_planon",
+        "p2_rank_lambda": 2
+      },
+      "flag_reason": "Refuted at primes dividing det(A)=26: p=2 gives a 2D planon (rank Lambda=2) and p=13 gives a codim-2 strict fractal (Lambda={0}, weight 91^k).",
+      "flagged": true,
+      "id": "AUD-01",
+      "published_claim": "Fully mobile excitations upon breaking U(1) down to any discrete subgroup.",
+      "source": "arXiv:1806.01855v1 (Bulmash & Barkeshli 2018), p. 4, Eq. (12) & Fig. 5"
+    },
+    {
+      "computed_value": {
+        "X3_minus_Y3_in_I3": true,
+        "f2_in_f1_g2_mod3": true,
+        "f2_in_f1_only_mod3": false,
+        "p3_classification": "non_reduced_2D_planon",
+        "p3_rank_lambda_radical": 2
+      },
+      "flag_reason": "True only as F_3 vector-space basis; in the Laurent ideal, f2 == f1^2 + f3 in (f1, f3) mod 3, and moreover I_3 = (X+Y+Z, (X-Y)^2) is non-reduced with radical (X-Y, Y-Z), a 2D planon (not fractal).",
+      "flagged": true,
+      "id": "AUD-02",
+      "published_claim": "In the Z_3 version of the U(1) Haah code, we find three independent charge configurations.",
+      "source": "arXiv:1812.05104v1 (Gromov 2019, PRX 9, 031035), p. 14, Sec. IV.B & Fig. 3(b)"
+    },
+    {
+      "computed_value": {
+        "counterexample_count_L2_to_64": 14,
+        "examples": [
+          {
+            "L": 9,
+            "exact_log2_GSD": 4,
+            "table1_sym_log2_GSD": 4
+          },
+          {
+            "L": 18,
+            "exact_log2_GSD": 8,
+            "table1_sym_log2_GSD": 8
+          },
+          {
+            "L": 21,
+            "exact_log2_GSD": 16,
+            "table1_sym_log2_GSD": 12
+          },
+          {
+            "L": 27,
+            "exact_log2_GSD": 4,
+            "table1_sym_log2_GSD": 4
+          },
+          {
+            "L": 33,
+            "exact_log2_GSD": 4,
+            "table1_sym_log2_GSD": 4
+          },
+          {
+            "L": 35,
+            "exact_log2_GSD": 12,
+            "table1_sym_log2_GSD": 12
+          },
+          {
+            "L": 36,
+            "exact_log2_GSD": 16,
+            "table1_sym_log2_GSD": 16
+          },
+          {
+            "L": 39,
+            "exact_log2_GSD": 4,
+            "table1_sym_log2_GSD": 4
+          }
+        ]
+      },
+      "flag_reason": "Overstated before the p. 13 building-block remark: composite multiples such as L=9,18,21,35,42,45,51 have nontrivial GSD.",
+      "flagged": true,
+      "id": "AUD-03",
+      "published_claim": "For linear sizes L not of the form 2^n - 2^m, the ground state is unique.",
+      "source": "arXiv:2406.19275v2 (Casasola et al. 2024, PRB 110, 195105), p. 10, after Eq. (3.17)"
+    },
+    {
+      "computed_value": {
+        "details": [
+          {
+            "Lx": 21,
+            "Ly": 21,
+            "delta": 4,
+            "exact_log2_GSD": 16,
+            "table1_sym_log2_GSD": 12
+          },
+          {
+            "Lx": 21,
+            "Ly": 42,
+            "delta": 4,
+            "exact_log2_GSD": 16,
+            "table1_sym_log2_GSD": 12
+          },
+          {
+            "Lx": 42,
+            "Ly": 21,
+            "delta": 4,
+            "exact_log2_GSD": 16,
+            "table1_sym_log2_GSD": 12
+          },
+          {
+            "Lx": 42,
+            "Ly": 42,
+            "delta": 8,
+            "exact_log2_GSD": 32,
+            "table1_sym_log2_GSD": 24
+          }
+        ],
+        "discrepancies_found": 4,
+        "pairs_checked_2_to_64": 3969
+      },
+      "flag_reason": "Single-building-block Table I misses additive CRT sums of distinct cyclotomic sectors (Phi_3 + Phi_7): e.g. (21,21) gives 16 vs 12 and (42,42) gives 32 vs 24.",
+      "flagged": true,
+      "id": "AUD-04",
+      "published_claim": "Table I + k_i(Lx x Ly) building blocks classifies log_2 GSD for all torus sizes.",
+      "source": "arXiv:2406.19275v2 (Casasola et al. 2024, PRB 110, 195105), p. 13, Table I"
+    },
+    {
+      "computed_value": {
+        "cartesian_string_direction": [
+          1,
+          -1
+        ],
+        "label_in_text": [
+          1,
+          1
+        ]
+      },
+      "flag_reason": "Orientation convention difference: Gromov's grid plots +y downward, whereas for L_{1,1}=X+Y-2 == X+Y (mod 2) in standard right-handed coordinates the string vector is (1, -1) (orthogonal to (1,1)).",
+      "flagged": true,
+      "id": "AUD-05",
+      "published_claim": "D_1 hopping direction in Z_2 (1,1) model is described as (1,1).",
+      "source": "arXiv:1812.05104v1 (Gromov 2019, PRX 9, 031035), p. 13, Figs. 4-5"
+    },
+    {
+      "computed_value": {
+        "eq108_110_exact_match": true
+      },
+      "flag_reason": null,
+      "flagged": false,
+      "id": "AUD-06",
+      "published_claim": "H1=x+y+1, H2=x^2+xy+2y+2, H3=y^2+xy+2x+2 satisfy H1^2 = H2 + H3 mod 3.",
+      "source": "arXiv:1812.05104v1 (Gromov 2019), p. 14, Eqs. (108)-(110)"
+    },
+    {
+      "computed_value": {
+        "syzygy_residual": "0"
+      },
+      "flag_reason": null,
+      "flagged": false,
+      "id": "AUD-07",
+      "published_claim": "D1^2 = D2 + 2 D3 for the 3D U(1) Haah code invariant derivatives.",
+      "source": "arXiv:1812.05104v1 (Gromov 2019), p. 12, Eq. (92)"
+    },
+    {
+      "computed_value": {
+        "14x7": 12,
+        "15x15": 28,
+        "15x5": 8,
+        "24x24": 32,
+        "24x6": 8,
+        "30x20": 16
+      },
+      "flag_reason": null,
+      "flagged": false,
+      "id": "AUD-08",
+      "published_claim": "log_2 GSD equals 8 for 24x6, 16 for 30x20, 8 for 15x5, 28 for 15x15, 12 for 14x7, 32 for 24x24.",
+      "source": "arXiv:2406.19275v2 (Casasola et al. 2024), pp. 11-13, Fig. 6 & worked examples"
+    },
+    {
+      "computed_value": {
+        "p2_L2_to_8_dim": [
+          3,
+          1,
+          7,
+          1,
+          3,
+          1,
+          15
+        ],
+        "p2_koszul_exact": true,
+        "p2_test3": true
+      },
+      "flag_reason": null,
+      "flagged": false,
+      "id": "AUD-09",
+      "published_claim": "Z_2 cubic code charge ideal (1+x+y+z, 1+xy+yz+zx) is exact (TO) and admits fractal generators.",
+      "source": "arXiv:1204.1063v4 (Haah 2013, CMP 324, 351-399), Def. 10, Prop. 3.2, cubic code"
+    },
+    {
+      "computed_value": {
+        "k4_expected_6_pow_4": 1296,
+        "k4_observed": 1296
+      },
+      "flag_reason": null,
+      "flagged": false,
+      "id": "AUD-10",
+      "published_claim": "H_1^{3^k-1} for Gromov (1,1) at p=3 has 6^k occupied process sites.",
+      "source": "OpenRSI Physics Commons issue #6619 (Qian, accepted 2026-12-24)"
+    }
+  ],
+  "manual_reading_only": [
+    {
+      "id": "MAN-01",
+      "note": "Read rendered PDF page 16 verbatim: poses the three open questions (field-theory fractal criterion, TO criterion without comparing to commuting projectors, torus polynomial criterion).",
+      "source": "arXiv:1812.05104v1 (Gromov 2019, PRX 9, 031035), Sec. V.B, p. 16"
+    },
+    {
+      "id": "MAN-02",
+      "note": "Read rendered PDF pages 5, 10-14, 33-34, 47-48: Higgsing fractal U(1) Eq. (9.1) to Z_2 yields the TD model; bulk+boundary anomaly sum 2N_c + 2(L^2 - N_c) = 2L^2.",
+      "source": "arXiv:2406.19275v2 (Casasola et al. 2024, PRB 110, 195105), Sec. IX-X, pp. 33-34, 47-48"
+    },
+    {
+      "id": "MAN-03",
+      "note": "Extracted PDF text verified Def. 10 (fractal generators = zero-divisors on coker epsilon), Prop. 3.2 (Buchsbaum-Eisenbud exactness), and Thm. 2 (scale recursion).",
+      "source": "arXiv:1204.1063v4 (Haah 2013, CMP 324, 351-399), Def. 10, Prop. 3.2, Prop. 5.1, Thm. 2"
+    },
+    {
+      "id": "MAN-04",
+      "note": "PDF downloaded and metadata/title verified (Fractal Symmetric Phases of Matter); background context for fractal SPTs.",
+      "source": "arXiv:1805.04097v3 (Devakul, You, Burnell, Sondhi 2018)"
+    },
+    {
+      "id": "MAN-05",
+      "note": "PDF downloaded and metadata/title verified (Quadrupole gauge theory: anti-Higgs mechanism and elastic dual); 2025 multipole-condensation literature context.",
+      "source": "arXiv:2411.19350v2 (Glodkowski et al., rev. 20 Jan 2025)"
+    },
+    {
+      "id": "MAN-06",
+      "note": "arXiv abstract page verified (A Partially Massless Superconductor); 2025 dipole-condensation Higgs context.",
+      "source": "arXiv:2507.15932v1 (Hinterbichler et al., 21 Jul 2025)"
+    },
+    {
+      "id": "MAN-07",
+      "note": "arXiv abstract page verified (Subsystem Symmetries and Fracton Models in Quantum Error Correction); 2026 subsystem-symmetry fracton context.",
+      "source": "arXiv:2608.18961v1 (Canossa, 19 Aug 2026)"
+    }
+  ],
+  "n_checked_by_calculation": 10,
+  "n_flagged": 5,
+  "n_manual_reading_only": 7
+}
